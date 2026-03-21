@@ -1,2 +1,3 @@
-# micro-e-learning-c3jb
-A online learning platform for modern development workflows
+# Micro E Learning C3Jb
+
+A online learning platform for modern development workflows.
